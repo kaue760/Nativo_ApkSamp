@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorAccent">#ffffff</color>
-    <color name="colorBackground">#ff7493e1</color>
-    <color name="colorPrimary">#ff7493e1</color>
-    <color name="colorPrimaryDark">#183174</color>
+    <color name="colorAccent">#F2C46D</color>
+    <color name="colorBackground">#FF101014</color>
+    <color name="colorPrimary">#FFB32635</color>
+    <color name="colorPrimaryDark">#FF190D12</color>
     <color name="colorTabBackground">#ff000000</color>
     <color name="colorTabSelected">#ff000000</color>
     <color name="colorTextDisabled">#7fffffff</color>
@@ -11,7 +11,7 @@
     <color name="colorTextMedium">#beffffff</color>
 
     <!--    md3     -->
-    <color name="seed">#2196F3</color>
+    <color name="seed">#B32635</color>
     <color name="md_theme_light_primary">#0061A4</color>
     <color name="md_theme_light_onPrimary">#FFFFFF</color>
     <color name="md_theme_light_primaryContainer">#D1E4FF</color>
@@ -41,13 +41,13 @@
     <color name="md_theme_light_shadow">#000000</color>
     <color name="md_theme_light_surfaceTint">#0061A4</color>
     <color name="md_theme_light_surfaceTintColor">#0061A4</color>
-    <color name="md_theme_dark_primary">#9ECAFF</color>
-    <color name="md_theme_dark_onPrimary">#003258</color>
-    <color name="md_theme_dark_primaryContainer">#00497D</color>
-    <color name="md_theme_dark_onPrimaryContainer">#D1E4FF</color>
-    <color name="md_theme_dark_secondary">#BBC7DB</color>
+    <color name="md_theme_dark_primary">#F2C46D</color>
+    <color name="md_theme_dark_onPrimary">#25130D</color>
+    <color name="md_theme_dark_primaryContainer">#5B1822</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FFE2B0</color>
+    <color name="md_theme_dark_secondary">#E4B6A8</color>
     <color name="md_theme_dark_onSecondary">#253140</color>
-    <color name="md_theme_dark_secondaryContainer">#3B4858</color>
+    <color name="md_theme_dark_secondaryContainer">#392027</color>
     <color name="md_theme_dark_onSecondaryContainer">#D7E3F7</color>
     <color name="md_theme_dark_tertiary">#D6BEE4</color>
     <color name="md_theme_dark_onTertiary">#3B2948</color>
@@ -57,9 +57,9 @@
     <color name="md_theme_dark_errorContainer">#93000A</color>
     <color name="md_theme_dark_onError">#690005</color>
     <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
-    <color name="md_theme_dark_background">#1A1C1E</color>
+    <color name="md_theme_dark_background">#101014</color>
     <color name="md_theme_dark_onBackground">#E2E2E6</color>
-    <color name="md_theme_dark_surface">#1A1C1E</color>
+    <color name="md_theme_dark_surface">#18171B</color>
     <color name="md_theme_dark_onSurface">#E2E2E6</color>
     <color name="md_theme_dark_surfaceVariant">#43474E</color>
     <color name="md_theme_dark_onSurfaceVariant">#C3C7CF</color>
@@ -71,10 +71,10 @@
     <color name="md_theme_dark_surfaceTint">#9ECAFF</color>
     <color name="md_theme_dark_surfaceTintColor">#9ECAFF</color>
 
-    <color name="md3_navigationbar_night">#1D2B2E</color>
+    <color name="md3_navigationbar_night">#101014</color>
     <color name="md3_navigationbar_light">#E6F0F0</color>
     <color name="md3_statusbar_light">#FFFBFF</color>
-    <color name="md3_statusbar_night">#1C1B1F</color>
+    <color name="md3_statusbar_night">#101014</color>
 
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
