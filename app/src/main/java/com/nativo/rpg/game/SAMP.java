@@ -44,7 +44,9 @@ public class SAMP extends GTASA {
         }
 
         System.loadLibrary("GTASA");
+        Log.i(TAG, "Native library GTASA loaded");
         System.loadLibrary("Alyn_SAMPMOBILE");
+        Log.i(TAG, "Native library Alyn_SAMPMOBILE loaded");
 
 /*
         // new version
@@ -94,14 +96,36 @@ public class SAMP extends GTASA {
             return;
         }
 
-        loadLibraries();
+        Log.i(TAG, "Stage 1: validating launcher intent");
+        try {
+            loadLibraries();
+        } catch (UnsatisfiedLinkError e) {
+            Log.e(TAG, "Stage 2 FAILED: native library loading", e);
+            Toast.makeText(this, "Falha ao carregar os arquivos do jogo. Envie o registro de erro ao suporte.", Toast.LENGTH_LONG).show();
+            finish();
+            return;
+        } catch (RuntimeException e) {
+            Log.e(TAG, "Stage 2 FAILED: unexpected library initialization error", e);
+            Toast.makeText(this, "Erro ao iniciar o jogo. Envie o registro de erro ao suporte.", Toast.LENGTH_LONG).show();
+            finish();
+            return;
+        }
 
+        Log.i(TAG, "Stage 2 complete: native libraries loaded");
         super.onCreate(savedInstanceState);
+        Log.i(TAG, "Stage 3 complete: GTASA activity created");
         Toast.makeText(this, "SA-MP Mobile Started", Toast.LENGTH_LONG).show();
 
         // delete MINFO.BIN and CINFO.BIN if they exist
-        File minfo = new File(getExternalFilesDir(null), "MINFO.BIN");
-        File cinfo = new File(getExternalFilesDir(null), "CINFO.BIN");
+        File externalDir = getExternalFilesDir(null);
+        if (externalDir == null) {
+            Log.e(TAG, "Stage 4 FAILED: app external files directory is unavailable");
+            Toast.makeText(this, "Não foi possível acessar os arquivos do jogo.", Toast.LENGTH_LONG).show();
+            finish();
+            return;
+        }
+        File minfo = new File(externalDir, "MINFO.BIN");
+        File cinfo = new File(externalDir, "CINFO.BIN");
 
         if (minfo.exists()) {
             Log.i(TAG, "Deleting MINFO.BIN");
@@ -113,8 +137,10 @@ public class SAMP extends GTASA {
             cinfo.delete();
         }
 
+        Log.i(TAG, "Stage 4: creating game interface");
         ui = new UI(this);
         ui.initializeUI();
+        Log.i(TAG, "Stage 4 complete: game interface initialized");
 
         /*
          * Do not abort the game when the APK is signed with a different key.
@@ -128,14 +154,24 @@ public class SAMP extends GTASA {
             Log.i(TAG, "Original release signature detected.");
         }
 
-        String gameDir = getExternalFilesDir(null).toString().concat("/");
-        Log.i(TAG, "Game directory: " + gameDir);
-
+        String gameDir = externalDir.getAbsolutePath().concat("/");
+        Log.i(TAG, "Stage 5: preparing native game initialization");
+        Log.i(TAG, "Game directory is available");
         try {
             setAssetManager(getAssets());
+            Log.i(TAG, "Stage 5a complete: AssetManager passed to native code");
             initializeSAMP(ui, gameDir, getSharedPreferences("samp_settings", Context.MODE_PRIVATE).getBoolean("offline_mode", false));
+            Log.i(TAG, "Stage 5b complete: initializeSAMP returned");
         } catch (UnsatisfiedLinkError e) {
-            Log.e(TAG, Objects.requireNonNull(e.getMessage()));
+            Log.e(TAG, "Stage 5 FAILED: missing native method/library", e);
+            Toast.makeText(this, "Falha na inicialização do motor do jogo. Envie o registro de erro ao suporte.", Toast.LENGTH_LONG).show();
+            finish();
+            return;
+        } catch (RuntimeException e) {
+            Log.e(TAG, "Stage 5 FAILED: Java error during game initialization", e);
+            Toast.makeText(this, "Erro durante a inicialização do jogo. Envie o registro de erro ao suporte.", Toast.LENGTH_LONG).show();
+            finish();
+            return;
         }
 
         // fullscreen
