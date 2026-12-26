@@ -47,10 +47,10 @@ public class MainActivity extends AppCompatActivity implements MaxAdListener, Ma
 
     private int retryAttempt;
 
-    // TODO: troque pelo IP/porta definitivos do seu servidor quando tiver.
-    private static final String SERVER1_HOST = "172.96.140.62";
-    private static final String SERVER1_PORT = "3148";
-    private static final String SERVER1_NAME = "Nativo RPG";
+    // Endereco usado somente internamente para consultar e conectar ao servidor.
+    private static final String SERVER1_HOST = "51.38.205.167";
+    private static final String SERVER1_PORT = "16985";
+    private static final String SERVER1_NAME = "COMPLEXO DOS CRIS";
 
     // TODO: preencha com os links reais das redes sociais.
     private static final String DISCORD_URL = "";
