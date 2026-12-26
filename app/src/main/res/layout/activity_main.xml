@@ -14,7 +14,7 @@
         android:layout_height="match_parent"
         android:contentDescription="@null"
         android:scaleType="centerCrop"
-        android:src="@drawable/launcher_bg" />
+        android:src="@drawable/complexo_background" />
 
     <!-- Escurece a parte de baixo pra dar legibilidade ao texto de players e ao botao Conectar.
          Usa dp fixo (nao sdp) de proposito: o app roda em paisagem, e sdp escala pela MENOR
