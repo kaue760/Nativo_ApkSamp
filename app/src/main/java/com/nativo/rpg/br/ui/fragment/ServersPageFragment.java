@@ -74,8 +74,8 @@ public class ServersPageFragment extends Fragment {
     private List<ServerPickerAdapter.DataClass> getMenuList() {
         if (menuList == null) {
             menuList = new ArrayList<>();
-            menuList.add(new ServerPickerAdapter.DataClass(getString(R.string.partners_servers), R.drawable.partners));
-            menuList.add(new ServerPickerAdapter.DataClass(getString(R.string.favorite_servers), R.drawable.favorite));
+            menuList.add(new ServerPickerAdapter.DataClass(getString(R.string.partners_servers), R.drawable.complexo_partners));
+            menuList.add(new ServerPickerAdapter.DataClass(getString(R.string.favorite_servers), R.drawable.complexo_favorites));
         }
         return menuList;
     }
