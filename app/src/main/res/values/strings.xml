@@ -1,13 +1,13 @@
 <resources>
-    <string name="app_name">Nativo SA-MP Mobile</string>
+    <string name="app_name">COMPLEXO DOS CRIS</string>
 	
     <string name="new_hud">New HUD (estilo GTA Online)</string>
-	<string name="connecting_to_server">Conectando ao servidor…</string>
+	<string name="connecting_to_server">Conectando ao COMPLEXO DOS CRIS…</string>
 	<string name="online">ONLINE</string>
-    <string name="server_1">Servidor 1</string>
+    <string name="server_1">COMPLEXO DOS CRIS</string>
     <string name="server_2">Servidor 2</string>
     <string name="server_3">Servidor 3</string>
-    <string name="server1_name_default">Nativo RPG</string>
+    <string name="server1_name_default">COMPLEXO DOS CRIS</string>
     <string name="server2_name_default">Em breve</string>
     <string name="server3_name_default">Em breve</string>
     <string name="tap_to_connect">Toque para conectar</string>
@@ -24,7 +24,7 @@
     <string name="settings">Configurações</string>
     <string name="support">Support</string>
     <string name="home">Home</string>
-    <string name="alyn_sa_mp">Nativo SA-MP</string>
+    <string name="alyn_sa_mp">COMPLEXO DOS CRIS</string>
     <string name="mobile">Mobile</string>
     <string name="add_server">Add Server</string>
     <string name="host_port">HOST:PORT</string>
