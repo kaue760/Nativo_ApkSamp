@@ -82,7 +82,7 @@ public class ServerAdapter extends RecyclerView.Adapter<ServerAdapter.ViewHolder
         }
 
         viewHolder.server_name.setText(serverModel.get(position).server_name);
-        viewHolder.server_address.setText("Address: " + serverModel.get(position).server_host + ":" + serverModel.get(position).server_port);
+        viewHolder.server_address.setText("Conexão oficial");
 
         if (serverModel.get(position).server_password.equals("0")) {
             viewHolder.server_password.setImageDrawable(activity.getResources().getDrawable(R.drawable.ic_unlocked));
@@ -123,7 +123,7 @@ public class ServerAdapter extends RecyclerView.Adapter<ServerAdapter.ViewHolder
             password_input_text.setText(savedPass);
 
             server_name.setText(serverModel.get(position).server_name);
-            server_address.setText("Address: " + serverModel.get(position).server_host + ":" + serverModel.get(position).server_port);
+            server_address.setText("Conexão oficial");
             server_players.setText("Players: " + serverModel.get(position).server_players + " / " + serverModel.get(position).server_maxplayers);
             server_gamemode.setText("Gamemode: " + serverModel.get(position).server_gamemode);
             server_language.setText("Language: " + serverModel.get(position).server_language);
