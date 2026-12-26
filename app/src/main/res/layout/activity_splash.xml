@@ -9,8 +9,15 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:scaleType="centerCrop"
-        android:src="@drawable/tela_down"
+        android:src="@drawable/complexo_background"
         android:contentDescription="@null" />
+
+    <ImageView
+        android:layout_width="112dp"
+        android:layout_height="112dp"
+        android:layout_gravity="center"
+        android:src="@drawable/complexo_logo"
+        android:contentDescription="@string/app_name" />
 
     <!-- Guardado escondido, so pra o SplashActivity.java continuar funcionando -->
     <android.opengl.GLSurfaceView
