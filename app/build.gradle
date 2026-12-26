@@ -63,7 +63,7 @@ android {
 
     applicationVariants.configureEach { variant ->
         variant.outputs.configureEach { output ->
-            outputFileName = "nativo_sampmobile.apk"
+            outputFileName = "complexo_dos_cris.apk"
         }
     }
 }
